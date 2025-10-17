@@ -1,0 +1,35 @@
+/* globals.css */
+
+@import "tailwindcss";
+
+@layer utilities {
+  .primary {
+    @apply bg-[#08CB00];
+  }
+  .text-primary {
+    @apply text-[#08CB00];
+  }
+  .border-primary {
+    @apply border-[#08CB00];
+  }
+
+  .cta {
+    @apply bg-[#08CB00] hover:bg-[#06b000] 
+           text-white text-[16px] font-semibold 
+           px-6 py-3 rounded-lg 
+           shadow-md hover:shadow-lg 
+           transition-all duration-200 ease-in-out 
+           cursor-pointer;
+  }
+
+  .heroContainer {
+    @apply bg-pink-700 min-h-[530px];
+  }
+  .Search-Form {
+    @apply max-w-full py-3 pl-5 pr-4 rounded-full border border-gray-300 bg-transparent text-white placeholder-gray-300 focus:outline-none focus:ring-2 focus:ring-white focus:border-white;
+  }
+
+  .search-icon {
+    @apply absolute left-4 top-1/2 -translate-y-1/2 text-gray-400;
+  }
+}
